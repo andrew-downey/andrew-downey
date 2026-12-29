@@ -18,7 +18,7 @@ Both were created personally and donated to [Anooserve](https://anooserve.com), 
 ## Also
 
 - **Home automation** — Home Assistant, heating control, and e-ink dashboards
-- **Open source** — I contribute and build in public; see my [GitLab](https://gitlab.com/Andernoo) for the full set of personal repositories (mirrored here for convenience)
+- **Open source** — I contribute and build in public; everything is here on GitHub.
 
 ## Stack
 
