@@ -22,7 +22,7 @@ Both were created personally and donated to [Anooserve](https://anooserve.com), 
 
 ## Stack
 
-Laravel · PHP · Vue · Next.js · Python · Home Assistant · Cloudflare · Docker · Proxmox
+Laravel · PHP · Vue · Nuxt · Python · Home Assistant · Cloudflare · Docker · Proxmox
 
 ## Support
 
