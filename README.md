@@ -1,15 +1,31 @@
-### Hi everyone, I'm Andrew. 
+# Andrew Downey
 
-Many of my personal repositories are over on [GitLab](https://gitlab.com/Andernoo). They may be mirrored here for convenience.
+Director of Engineering by day, home-automation and AI tinkerer by night. Based in Northern Ireland.
 
----
+I build tools that make AI agents less wasteful with their context — and the kind of home systems that actually get used.
 
-My current projects are using these technologies; give them a try!
+## Featured project
 
-![enter image description here](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+### [better-context](https://github.com/anooserve/better-context)
 
- ![enter image description here](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)  ![enter image description here](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![enter image description here](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
- 
-  ![enter image description here](https://img.shields.io/badge/NVIDIA-GTX3090-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![enter image description here](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-  
-  ![enter image description here](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![enter image description here](https://img.shields.io/badge/GitLab_CI-330F63?style=for-the-badge&logo=gitlab&logoColor=white)
+Tag-and-drop context reduction for AI agents. Every message gets a stable `§N§` tag; the agent drops what it's done with (whole tool arcs included) and recovers anything dropped with a single expand. Queue-only, never rewrites history.
+
+- **Laravel** — middleware + tools for the [Laravel AI SDK](https://laravel.com/docs/ai), on [Packagist](https://packagist.org/packages/anooserve/better-context)
+- **Hermes Agent** — context-engine plugin with the same design: [github.com/anooserve/better-context-hermes](https://github.com/anooserve/better-context-hermes)
+
+Both were created personally and donated to [Anooserve](https://anooserve.com), which hosts them.
+
+## Also
+
+- **Home automation** — Home Assistant, heating control, and e-ink dashboards
+- **Open source** — I contribute and build in public; see my [GitLab](https://gitlab.com/Andernoo) for the full set of personal repositories (mirrored here for convenience)
+
+## Stack
+
+Laravel · PHP · Vue · Next.js · Python · Home Assistant · Cloudflare · Docker · Proxmox
+
+## Support
+
+If my work is useful to you, consider supporting it:
+
+**[☕ Buy me a coffee on Ko-fi →](https://ko-fi.com/andrewdowney)**
