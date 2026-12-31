@@ -1,24 +1,20 @@
 # Andrew Downey
 
-Director of Engineering by day, home-automation and AI tinkerer by night. Based in Northern Ireland.
+Director of Engineering by day, home-automation tinkerer the rest of it. Northern Ireland.
 
-I build tools that make AI agents less wasteful with their context — and the kind of home systems that actually get used.
+Most of what I build lately is for AI agents: tools that stop them wasting context on work they've already finished, plus the kind of home systems I actually use myself rather than just wire up and forget.
 
-## Featured project
+## better-context
 
-### [better-context](https://github.com/anooserve/better-context)
+[better-context](https://github.com/anooserve/better-context) is the one I'm happiest with so far. Every message gets a stable `§N§` tag. The agent drops what it's done with — whole tool arcs, not just single results — and pulls anything back with one expand. Nothing rewrites history; drops are queued, not applied.
 
-Tag-and-drop context reduction for AI agents. Every message gets a stable `§N§` tag; the agent drops what it's done with (whole tool arcs included) and recovers anything dropped with a single expand. Queue-only, never rewrites history.
+There are two versions. A [Laravel](https://github.com/anooserve/better-context) package (middleware and tools for the [Laravel AI SDK](https://laravel.com/docs/ai), on [Packagist](https://packagist.org/packages/anooserve/better-context)), and a [Hermes Agent](https://github.com/anooserve/better-context-hermes) context-engine plugin built on the same idea. I made both myself and donated them to [Anooserve](https://anooserve.com), which hosts them now.
 
-- **Laravel** — middleware + tools for the [Laravel AI SDK](https://laravel.com/docs/ai), on [Packagist](https://packagist.org/packages/anooserve/better-context)
-- **Hermes Agent** — context-engine plugin with the same design: [github.com/anooserve/better-context-hermes](https://github.com/anooserve/better-context-hermes)
+## The rest of it
 
-Both were created personally and donated to [Anooserve](https://anooserve.com), which hosts them.
+Home automation takes up most of the evenings — Home Assistant, heating control, e-ink dashboards for the kitchen wall. Then there's the usual sprawl: ESP32s, Pis, Proxmox, TrueNAS, things on the bench that only half work.
 
-## Also
-
-- **Home automation** — Home Assistant, heating control, and e-ink dashboards
-- **Open source** — I contribute and build in public; everything is here on GitHub.
+I build in public where I can. If a repo here looks unfinished, it probably is; I tend to start things and only tidy them up once they've earned it.
 
 ## Stack
 
@@ -26,6 +22,4 @@ Laravel · PHP · Vue · Nuxt · Tailwind CSS · TypeScript · Python · Go · M
 
 ## Support
 
-If my work is useful to you, consider supporting it:
-
-**[☕ Buy me a coffee on Ko-fi →](https://ko-fi.com/andrewdowney)**
+If any of this is useful to you, [buy me a coffee on Ko-fi ☕](https://ko-fi.com/andrewdowney). No pressure either way.
